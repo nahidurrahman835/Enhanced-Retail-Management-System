@@ -1,0 +1,22 @@
+# Operating System Files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# VS Code Settings
+.vscode/
+
+# Temporary and Backup Files
+*.tmp
+*.bak
+*.log
+*.swp
+*~
+
+# Environment and Secret Files
+.env
+.env.*
+!.env.example
+
+# Temporary Export Files
+*.temp
