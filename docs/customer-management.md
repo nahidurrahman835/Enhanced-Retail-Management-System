@@ -40,4 +40,4 @@ Each customer record may contain:
 
 6. Expected Outcome
 
-This module will help the retail business maintain organized customer records, improve customer service, and track customer purchasing activities efficiently.
+This module will help the retail business maintain organized customer records, improve customer service, and track customer purchasing activities efficiently.mmmmllll
