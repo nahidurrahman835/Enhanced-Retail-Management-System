@@ -38,5 +38,5 @@ To be updated according to the technologies selected by the project team.
 
 ## Project Status
 
-Initial project structure and repository setup.ab
+Initial project structure and repository setup.
 
